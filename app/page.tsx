@@ -110,7 +110,7 @@ export default function Home() {
           <div>
             <span className="eyebrow">SEMESTER 1 CURRICULUM</span>
             <h2>Explore your BCA courses</h2>
-            <p>Track your coursework, lab records, and project milestones.</p>
+            <p>Track your Semester 1 coursework, SDLC lab records, and GitHub milestones.</p>
           </div>
           <span className="course-count">03 COURSES</span>
         </div>
