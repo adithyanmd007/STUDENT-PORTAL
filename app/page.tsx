@@ -12,9 +12,9 @@ type Course = {
 };
 
 const courses: Course[] = [
-  { code: "SQL-101", title: "SQL Fundamentals", tag: "DATABASE", duration: "4 weeks", progress: 72, desc: "Learn queries, joins, grouping and database basics." },
-  { code: "PY-201", title: "Python Programming", tag: "PROGRAMMING", duration: "6 weeks", progress: 38, desc: "Practise Python fundamentals, functions and file handling." },
-  { code: "WD-301", title: "Web Development", tag: "DEVELOPMENT", duration: "5 weeks", progress: 15, desc: "Explore HTML, CSS, JavaScript and modern web applications." }
+  { code: "26BCA1AEC02", title: "Software Development Life Cycle", tag: "ENGINEERING", duration: "12 weeks", progress: 85, desc: "Master SDLC models, SRS documentation, Agile, Jira, and UML design." },
+  { code: "26BCA1AEC01", title: "Applied Programming with Python & Git", tag: "PROGRAMMING", duration: "12 weeks", progress: 78, desc: "Build Python applications, manage Git branches, and collaborate on GitHub." },
+  { code: "MFCS-101", title: "Mathematics Foundations for CS", tag: "MATHEMATICS", duration: "12 weeks", progress: 90, desc: "Explore permutations, combinations, matrices, and discrete structures." }
 ];
 
 export default function Home() {
@@ -61,14 +61,14 @@ export default function Home() {
 
       <section className="hero">
         <div className="hero-copy">
-          <span className="eyebrow">YOUR LEARNING JOURNEY STARTS HERE</span>
-          <h1>Learn today.<br /><span>Build your future.</span></h1>
-          <p>Access your courses, track your learning progress and take the next step towards your goals.</p>
+          <span className="eyebrow">JAIN UNIVERSITY · SCHOOL OF CS & IT</span>
+          <h1>Jain University BCA.<br /><span>Student Portal.</span></h1>
+          <p>Access your Semester 1 courses, track lab progress, and manage your academic workflow.</p>
           <a className="primary-link" href="#courses">Explore courses <span>→</span></a>
           <div className="hero-stats">
-            <div><strong>03</strong><small>Demo courses</small></div>
-            <div><strong>100%</strong><small>Learning mindset</small></div>
-            <div><strong>24/7</strong><small>Learn at your pace</small></div>
+            <div><strong>03</strong><small>Core subjects</small></div>
+            <div><strong>100%</strong><small>Practical focus</small></div>
+            <div><strong>24/7</strong><small>Portal access</small></div>
           </div>
         </div>
 
@@ -78,7 +78,7 @@ export default function Home() {
             <div className="welcome-state">
               <span className="status-pill">● SIGNED IN</span>
               <h2>Welcome, {name}!</h2>
-              <p>You are viewing the Student Portal demo.</p>
+              <p>You are viewing the BCA Semester 1 Student Portal.</p>
               <div className="student-summary">
                 <span className="avatar">{name.charAt(0).toUpperCase()}</span>
                 <div><strong>{name}</strong><small>{email}</small></div>
@@ -90,12 +90,12 @@ export default function Home() {
             <>
               <span className="card-kicker">STUDENT ACCESS</span>
               <h2>Welcome back</h2>
-              <p className="card-description">Enter your details to explore the demo portal.</p>
+              <p className="card-description">Enter your details to explore the BCA portal.</p>
               <form onSubmit={login}>
                 <label htmlFor="studentName">Student name</label>
-                <input id="studentName" value={name} onChange={(event) => setName(event.target.value)} placeholder="e.g. Ananya Kumar" />
+                <input id="studentName" value={name} onChange={(event) => setName(event.target.value)} placeholder="e.g. Adithyan M D" />
                 <label htmlFor="studentEmail">Email address</label>
-                <input id="studentEmail" type="email" value={email} onChange={(event) => setEmail(event.target.value)} placeholder="student@example.com" />
+                <input id="studentEmail" type="email" value={email} onChange={(event) => setEmail(event.target.value)} placeholder="student@jainuniversity.ac.in" />
                 {message && <p className="form-message">{message}</p>}
                 <button className="submit-button" type="submit">Login to portal <span>→</span></button>
               </form>
@@ -108,9 +108,9 @@ export default function Home() {
       <section className="courses-section" id="courses">
         <div className="section-heading">
           <div>
-            <span className="eyebrow">KEEP MOVING FORWARD</span>
-            <h2>Explore your courses</h2>
-            <p>Build practical skills with these sample learning paths.</p>
+            <span className="eyebrow">SEMESTER 1 CURRICULUM</span>
+            <h2>Explore your BCA courses</h2>
+            <p>Track your coursework, lab records, and project milestones.</p>
           </div>
           <span className="course-count">03 COURSES</span>
         </div>
@@ -124,7 +124,7 @@ export default function Home() {
                 <div className="course-meta"><span>{course.code}</span><span>{course.duration}</span></div>
                 <h3>{course.title}</h3>
                 <p>{course.desc}</p>
-                <div className="progress-label"><span>Sample progress</span><strong>{course.progress}%</strong></div>
+                <div className="progress-label"><span>Course progress</span><strong>{course.progress}%</strong></div>
                 <div className="progress-track"><span style={{ width: `${course.progress}%` }} /></div>
                 <button className="course-button" onClick={handleCourseClick}>View course <span>↗</span></button>
               </div>
@@ -137,12 +137,12 @@ export default function Home() {
         <div>
           <span className="eyebrow">LEARN BY DOING</span>
           <h2>Small steps. Real progress.</h2>
-          <p>This sample website is a classroom project for practising Next.js, Git, GitHub and deployment.</p>
+          <p>Built for SDLC Experiments 7 & 8 using Next.js, Git, GitHub, and Vercel.</p>
         </div>
         <div className="about-badge">BUILD<br />LEARN<br />GROW</div>
       </section>
 
-      <footer><span>© 2026 Student Portal Demo</span><span>Built for learning · Next.js</span></footer>
+      <footer><span>© 2026 Jain University Student Portal</span><span>Built for SDLC Lab · Next.js</span></footer>
     </main>
   );
 }
