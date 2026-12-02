@@ -62,7 +62,7 @@ export default function Home() {
       <section className="hero">
         <div className="hero-copy">
           <span className="eyebrow">JAIN UNIVERSITY · SCHOOL OF CS & IT</span>
-          <h1>Jain University BCA.<br /><span>Student Portal.</span></h1>
+          <h1>Jain University BCA.<br /><span>Official Student Portal.</span></h1>
           <p>Access your Semester 1 courses, track lab progress, and manage your academic workflow.</p>
           <a className="primary-link" href="#courses">Explore courses <span>→</span></a>
           <div className="hero-stats">
